@@ -5,12 +5,12 @@
 class Protolint < Formula
   desc "Pluggable tool to enforce Protocol Buffer style and conventions"
   homepage "https://github.com/yoheimuta/protolint"
-  version "0.58.0"
+  version "0.59.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yoheimuta/protolint/releases/download/v0.58.0/protolint_0.58.0_darwin_amd64.tar.gz"
-      sha256 "c45ee39ae75662efae677291e9a3ca284ace16b838570db54e01fd8967a9f972"
+      url "https://github.com/yoheimuta/protolint/releases/download/v0.59.1/protolint_0.59.1_darwin_amd64.tar.gz"
+      sha256 "75a704a28faa1c1a500a2d288c550a58e05939a9f6b4e7571d7582c3c86c6faf"
 
       def install
         bin.install "protolint"
@@ -19,8 +19,8 @@ class Protolint < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yoheimuta/protolint/releases/download/v0.58.0/protolint_0.58.0_darwin_arm64.tar.gz"
-      sha256 "d4a12544fdabc2ad4b662c90c21abe22ba33264bda6369dacd4c8e55b81e6b21"
+      url "https://github.com/yoheimuta/protolint/releases/download/v0.59.1/protolint_0.59.1_darwin_arm64.tar.gz"
+      sha256 "4e3ae1e2c0cad2e6df3741e5d613fd01a4e166b1677620c073d4ef226892d9c7"
 
       def install
         bin.install "protolint"
@@ -32,8 +32,8 @@ class Protolint < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/yoheimuta/protolint/releases/download/v0.58.0/protolint_0.58.0_linux_amd64.tar.gz"
-      sha256 "158d6e06c2f0cd96d9916c6e6fceb6af95c9f1006be78b9b950061cc37408a95"
+      url "https://github.com/yoheimuta/protolint/releases/download/v0.59.1/protolint_0.59.1_linux_amd64.tar.gz"
+      sha256 "b022b163cf6e42dc9580a802d877383a5d487169eac5b24f059c845e9e43b04c"
       def install
         bin.install "protolint"
         bin.install "protoc-gen-protolint"
@@ -41,8 +41,8 @@ class Protolint < Formula
       end
     end
     if Hardware::CPU.arm? and !Hardware::CPU.is_64_bit?
-      url "https://github.com/yoheimuta/protolint/releases/download/v0.58.0/protolint_0.58.0_linux_armv6.tar.gz"
-      sha256 "137b2d86eb47a41887e7f22577b61073000b6131de719a266faf8e65f9ca62bf"
+      url "https://github.com/yoheimuta/protolint/releases/download/v0.59.1/protolint_0.59.1_linux_armv6.tar.gz"
+      sha256 "1d479696947e07a518cc74c6493dc4ebecd7152453e4654a80bd21267d23052e"
       def install
         bin.install "protolint"
         bin.install "protoc-gen-protolint"
@@ -50,8 +50,8 @@ class Protolint < Formula
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/yoheimuta/protolint/releases/download/v0.58.0/protolint_0.58.0_linux_arm64.tar.gz"
-      sha256 "a97d2a117b7d2eb9e87c1ca094367140967b53d48c819ea1b1824760f09f83e0"
+      url "https://github.com/yoheimuta/protolint/releases/download/v0.59.1/protolint_0.59.1_linux_arm64.tar.gz"
+      sha256 "cb842b081520f3cfa94f5978d313b52a01da39a6634212dda420d19b1bb5f2e9"
       def install
         bin.install "protolint"
         bin.install "protoc-gen-protolint"
